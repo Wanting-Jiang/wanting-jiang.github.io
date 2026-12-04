@@ -200,6 +200,18 @@
       line-height: 1.4;
     }
 
+    .paper-title a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .paper-title a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
     .paper-meta {
       display: inline-block;
       font-size: 0.72rem;
@@ -423,32 +435,35 @@
     <div class="section" id="research">
       <div class="section-label">Research</div>
 
-      <div class="subsection-label">Working Papers</div>
+      <div class="subsection-label">Publications</div>
       <div class="paper-list">
         <div class="paper">
-          <div class="paper-title">Financial Engagement Behaviors of Immigrant Populations</div>
-          <div class="paper-meta">R&amp;R &middot; Journal of Consumer Policy</div>
+          <div class="paper-title"><a href="https://doi.org/10.1007/s10603-026-09642-4" target="_blank" rel="noopener">Financial Engagement Behaviors of Immigrant Populations</a></div>
+          <div class="paper-meta">Journal of Consumer Policy &middot; 2026</div>
           <div class="paper-presented">Presented at ACCI, PAA</div>
           <details class="abstract">
             <summary>Abstract</summary>
             <p class="paper-desc">
-              Understanding immigrants' financial engagement is key to addressing structural barriers
+              Understanding immigrants&rsquo; financial engagement is key to addressing structural barriers
               to financial inclusion. This study provides a descriptive account of how being unbanked
               and the use of credit, domestic transactional, and international remittance alternative
               financial services (AFS) vary with citizenship status and co-ethnic enclave concentration.
-              Immigrants' AFS use reflects two distinct needs: cross-border ties to home countries and
+              Immigrants&rsquo; AFS use reflects two distinct needs: cross-border ties to home countries and
               domestic needs within the U.S. Non-citizens exhibit higher unbanked rates and greater use
               of remittance AFS, with no corresponding increase in credit or domestic transactional AFS
-              use. Instrumental variable estimates using 1990 settlement shares suggest that immigrants
-              in areas with higher country-of-origin enclave concentration are more likely to be
-              unbanked and, among non-citizens, to use domestic credit and transactional AFS, whereas
-              remittance use does not vary with enclave residence. These findings offer a descriptive
-              framework for understanding immigrant financial engagement, with implications for
-              consumer policy on cross-border financial services.
+              use. Instrumental variable estimates using 1990 settlement shares suggest that enclave
+              concentration is associated with higher unbanked rates among citizens and with greater
+              use of domestic credit and transactional AFS among non-citizens. Remittance use does not
+              vary with enclave residence. These findings offer a descriptive framework for understanding
+              immigrant financial engagement, with implications for consumer policy on cross-border
+              financial services.
             </p>
           </details>
         </div>
+      </div>
 
+      <div class="subsection-label">Working Papers</div>
+      <div class="paper-list">
         <div class="paper">
           <div class="paper-title">Enclaves as Buffers or Amplifiers? Immigrant Communities and the Chilling Effect of Welfare Policy</div>
           <div class="paper-meta">Manuscript in preparation</div>
